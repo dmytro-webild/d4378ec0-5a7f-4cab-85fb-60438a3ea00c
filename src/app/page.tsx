@@ -70,11 +70,11 @@ export default function LandingPage() {
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/lady-with-glowing-look-applying-face-cream-camera-using-moisturizer-sunscreen-cheeks-flawless-young-model-being-confident-positive-about-dermatology-products-self-love_482257-66629.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/lady-with-glowing-look-applying-face-cream-camera-using-moisturizer-sunscreen-cheeks-flawless-young-model-being-confident-positive-about-dermatology-products-self-love_482257-66629.jpg?_wi=1",
           imageAlt: "Aesthetic treatment session",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-charming-elegant-brunette-woman-sequins-mask-posing-black_149155-4807.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-charming-elegant-brunette-woman-sequins-mask-posing-black_149155-4807.jpg?_wi=1",
           imageAlt: "Studio atmosphere",
         },
         {
@@ -139,7 +139,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/horizontal-banner-with-jade-roller-guasha_23-2149446532.jpg",
             imageAlt: "Injection Detail",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/lady-with-glowing-look-applying-face-cream-camera-using-moisturizer-sunscreen-cheeks-flawless-young-model-being-confident-positive-about-dermatology-products-self-love_482257-66629.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/lady-with-glowing-look-applying-face-cream-camera-using-moisturizer-sunscreen-cheeks-flawless-young-model-being-confident-positive-about-dermatology-products-self-love_482257-66629.jpg?_wi=2",
           imageAlt: "modern skin care aesthetic treatment",
         },
         {
@@ -153,7 +153,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/young-woman-going-through-microblading-treatment_23-2149102657.jpg",
             imageAlt: "Brow Shaping",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-charming-elegant-brunette-woman-sequins-mask-posing-black_149155-4807.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-charming-elegant-brunette-woman-sequins-mask-posing-black_149155-4807.jpg?_wi=2",
           imageAlt: "modern skin care aesthetic treatment",
         },
       ]}
